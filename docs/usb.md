@@ -26,7 +26,7 @@ VID:PIDはWindowsドライバーがGLシリーズなどに共通で使うIDで�
 
 ## Windows DLLのインターフェース
 
-`gtcusbr.dll` はWindowsのユーザーモードDLLです。`gtcusbr.sys` がUSBデバイスを受け持ちます。V2.05のドライバーINFは `USB\VID_0B4D&PID_3000` に一致しますが、現行配布ページの対象機種一覧にはGL800の明示がありません。
+`gtcusbr.dll` はWindowsのユーザーモードDLL、`gtcusbr.sys` はUSBデバイスを扱うカーネルドライバーです。V2.05の実機への割り当てと、DLLからデバイスを開く手順は[Windows USBドライバー](windows-usb-driver.md)にまとめています。
 
 旧 `GL200_800APS` V1.04付属DLL（1.3.0.0、57,344バイト）は、付属開発資料内のDLLとSHA-256が一致しました。PE32/I386で、`KERNEL32.dll` のファイルI/O・`DeviceIoControl` と `SETUPAPI.dll` のデバイス列挙に依存します。32ビットWindowsプロセスから `__stdcall` で呼びます。
 

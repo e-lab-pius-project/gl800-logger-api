@@ -6,6 +6,7 @@ Raspberry Piで低速多チャンネル計測・高速波形・CANメッセー�
 | --- | --- |
 | [GL800 コマンドとデータ形式](docs/gl800-api.md) | LAN・USB共通コマンド、瞬時値、連続データ、GBD回収 |
 | [USB接続とDLL](docs/usb.md) | 実機のUSB記述子、Windows DLLのABI、Raspberry Piでの検証手順 |
+| [Windows USBドライバー](docs/windows-usb-driver.md) | V2.05のINF・署名・実機への割り当て、DLLがドライバーを開く手順 |
 | [統合ロガー設計](docs/integration.md) | 3系統の役割、時刻、欠測、実機での受入試験 |
 | [出典と実機確認記録](docs/evidence.md) | メーカー資料、確認済みの範囲、応答時間 |
 

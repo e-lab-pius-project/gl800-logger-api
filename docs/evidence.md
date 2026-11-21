@@ -43,7 +43,7 @@ USB側は機器のPnP ID `0b4d:3000` と、構成1／IF 0／Bulk OUT `0x01`・IN
 | GL-Connection付属 1.6.1.0 | 17,408バイト、x86。先行試験ではWindowsのx86 PowerShellとUSBドライバーV2.05を使用 | 先行試験で `ONE?` に対する66バイト取得を確認 |
 | GL28-APS V1.11付属 1.6.1.0 | 17,408バイト。配布CABから読み取り。SHA-256 `c490265d068e85f4938daffeafbe3c9fe0af38025ae58a4bb7cde19c454bdfce` | 今回の再試験では `OpenDevice` がWin32エラー1248を返した |
 
-旧DLLの仕様書でエラー1248（`ERROR_NO_MORE_DEVICES`）は使用可能な未使用機器が見つからない場合に対応します。今回の原因は未特定です。アプリから開けることと、OSにUSB機器として列挙されることは別々に検証します。
+旧DLLの仕様書でエラー1248（`ERROR_NO_MORE_DEVICES`）は使用可能な未使用機器が見つからない場合に対応します。後続の実機調査と旧DLLの静的解析で、エラー1248が返る条件を追加で確認しました。[Windows USBドライバー](windows-usb-driver.md#実機での接続診断)
 
 ### 先行試験の単発コマンド応答時間
 
