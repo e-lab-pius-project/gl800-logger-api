@@ -24,6 +24,6 @@ PiからUSBを試す場合は、[USB接続とDLL](docs/usb.md#raspberry-piでの
 python3 tools/gl800_probe.py usb
 ```
 
-LANの単発取得とWindowsでのUSB取得は実機で確認済みです。Pi用USBプローブは、実測したエンドポイントを使う初回検証用です。Piからの通信と連続収録は実機検証が残っています。
+LANの単発取得とWindowsでのUSB取得は実機で確認済みです。LANの連続取得試験ではUSB接続とAPS起動が続く状態で欠測があり、LAN単独での確認が残っています。Pi用USBプローブは、実測したエンドポイントを使う初回検証用です。[実機確認記録](docs/evidence.md)
 
 メーカーの取扱説明書・DLL・ドライバーは[出典](docs/evidence.md#メーカー資料)から入手できます。このリポジトリには調査資料と自作の確認コードを収録します。
